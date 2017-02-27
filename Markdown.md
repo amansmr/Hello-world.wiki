@@ -1,6 +1,6 @@
-C'est un petit langage très simple qui permet d'écrire du HTML de façon raccourcie. On peut s'en servir sur certains forums (Le Site du Zéro, Stack Overflow...) ou pour rédiger des documentations (incontournable sur GitHub).
+C'est un **petit langage très simple** qui permet d'écrire du HTML de façon raccourcie. On peut s'en servir sur certains forums (Le Site du Zéro, Stack Overflow...) ou pour rédiger des documentations (incontournable sur GitHub).
 
-Qu’est-ce que Markdown ?
+ Qu’est-ce que Markdown ?
 
 Le but de la syntaxe Markdown est d’offrir une syntaxe facile à lire et à écrire.
 
